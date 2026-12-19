@@ -129,7 +129,7 @@ pip install -r requirements.txt
 For questions or contributions:  
 - **Name**: Mahmoud Abdelhamid  
 - **Email**: [mahmoudabdulhamid22@gmail.com](mailto:mahmoudabdulhamid22@gmail.com)  
-- **GitHub**: [https://github.com/0Xuser100](https://github.com/0Xuser100)  
+- **GitHub**: [https://github.com/mahmoud-abdelhamid-ai](https://github.com/mahmoud-abdelhamid-ai)  
 
 ---
 
